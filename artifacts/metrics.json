@@ -7,5 +7,5 @@
   "base_rate": 0.028,
   "evaluation": "5-fold stratified out-of-fold",
   "n_customers": 55907,
-  "train_seconds": 3.5
+  "train_seconds": 2.8
 }
